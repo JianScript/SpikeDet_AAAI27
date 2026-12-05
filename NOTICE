@@ -1,0 +1,11 @@
+SpikeDet: Unleashing SNNs for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention (AAAI 2027).
+
+This distribution contains code derived from Ultralytics YOLO (AGPL-3.0, Copyright Ultralytics) and YOLOv12. The detector blocks, detection losses, task-aligned assignment, box utilities, instance utilities, and selected augmentation transforms are adapted from the supplied YOLOv12/Ultralytics 8.3.63 repository.
+
+Upstream projects:
+https://github.com/ultralytics/ultralytics
+https://github.com/sunsmarterjie/yolov12
+
+Modified distribution: SpikeDet architecture, TM-LIF integer training and temporal inference, DSSA module naming, standalone data/training/inference entry points, and portable state-dictionary checkpoints.
+
+The distribution retains the GNU Affero General Public License version 3; see LICENSE. Attribution is consolidated here; Python source comments and docstrings have been removed for this release.

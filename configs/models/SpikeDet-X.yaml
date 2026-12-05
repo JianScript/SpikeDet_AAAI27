@@ -1,0 +1,28 @@
+nc: 80
+scale: x
+
+backbone:
+  - [-1, 1, SpikeConv, [96, 3, 2, 1, 1, 1, true]]
+  - [-1, 1, SpikeConv, [192, 3, 2, 1, 2]]
+  - [-1, 2, SpikeC3k2, [384, true, 0.25]]
+  - [-1, 1, SpikeConv, [384, 3, 2, 1, 4]]
+  - [-1, 2, SpikeC3k2, [768, true, 0.25]]
+  - [-1, 1, SpikeConv, [768, 3, 2, 1]]
+  - [-1, 4, SpikeStage, [768, true, false, 1, true]]
+  - [-1, 1, SpikeConv, [768, 3, 2, 1]]
+  - [-1, 4, SpikeStage, [768, true, false, 1, true]]
+
+head:
+  - [-1, 1, nn.Upsample, [null, 2, nearest]]
+  - [[-1, 6], 1, Concat, [1]]
+  - [-1, 2, SpikeStage, [768, false]]
+  - [-1, 1, nn.Upsample, [null, 2, nearest]]
+  - [[-1, 4], 1, Concat, [1]]
+  - [-1, 2, SpikeStage, [384, false]]
+  - [-1, 1, SpikeConv, [384, 3, 2, 1]]
+  - [[-1, 11], 1, Concat, [1]]
+  - [-1, 2, SpikeStage, [768, false]]
+  - [-1, 1, SpikeConv, [768, 3, 2, 1]]
+  - [[-1, 8], 1, Concat, [1]]
+  - [-1, 2, SpikeC3k2, [768, true]]
+  - [[14, 17, 20], 1, DetectionHead, [nc]]
