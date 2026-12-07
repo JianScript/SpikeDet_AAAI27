@@ -15,7 +15,7 @@
 模型 YAML 使用 `backbone`/`head` 分段，每行为 `[from, repeats, module, args]`。通道数和重复次数按各尺寸直接指定，输入通道自动推导。
 
 ```text
-SpikeDet_AAAI_2027/
+SpikeDet_AAAI27/
 ├── spikedet/
 │   ├── nn/
 │   │   ├── tmlif.py
@@ -39,7 +39,7 @@ SpikeDet_AAAI_2027/
 
 ## 环境
 
-已在 Python 3.11、PyTorch 2.2.2、torchvision 0.17.2 和 CUDA 12.1 环境验证。以下命令均在 `SpikeDet_AAAI_2027` 目录内执行。
+已在 Python 3.11、PyTorch 2.2.2、torchvision 0.17.2 和 CUDA 12.1 环境验证。以下命令均在 `SpikeDet_AAAI27` 目录内执行。
 
 ```bash
 conda create -n spikedet python=3.11 -y
@@ -51,10 +51,10 @@ pip install -r requirements.txt
 
 从 GitHub Releases 下载预训练权重，并按以下路径保存（相对于仓库根目录）：
 
-- [SpikeDet-S](https://github.com/JianScript/SpikeDet_AAAI_2027/releases/download/weights-v1/SpikeDet-S.pt)：`weights/SpikeDet-S.pt`
-- [SpikeDet-M](https://github.com/JianScript/SpikeDet_AAAI_2027/releases/download/weights-v1/SpikeDet-M.pt)：`weights/SpikeDet-M.pt`
-- [SpikeDet-L](https://github.com/JianScript/SpikeDet_AAAI_2027/releases/download/weights-v1/SpikeDet-L.pt)（T=4）：`weights/SpikeDet-L.pt`
-- [SpikeDet-X](https://github.com/JianScript/SpikeDet_AAAI_2027/releases/download/weights-v1/SpikeDet-X.pt)：`weights/SpikeDet-X.pt`
+- [SpikeDet-S](https://github.com/JianScript/SpikeDet_AAAI27/releases/download/weights-v1/SpikeDet-S.pt)：`weights/SpikeDet-S.pt`
+- [SpikeDet-M](https://github.com/JianScript/SpikeDet_AAAI27/releases/download/weights-v1/SpikeDet-M.pt)：`weights/SpikeDet-M.pt`
+- [SpikeDet-L](https://github.com/JianScript/SpikeDet_AAAI27/releases/download/weights-v1/SpikeDet-L.pt)（T=4）：`weights/SpikeDet-L.pt`
+- [SpikeDet-X](https://github.com/JianScript/SpikeDet_AAAI27/releases/download/weights-v1/SpikeDet-X.pt)：`weights/SpikeDet-X.pt`
 
 ```bash
 python predict.py --weights weights/SpikeDet-S.pt --source path/to/image.jpg --device cuda:0

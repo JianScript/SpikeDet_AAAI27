@@ -15,7 +15,7 @@ Standalone implementation of SpikeDet-S/M/L/X with integer-activation training a
 Model YAML files use `backbone`/`head` sections with `[from, repeats, module, args]` rows. Channels and repeat counts are specified for each scale; input channels are inferred automatically.
 
 ```text
-SpikeDet_AAAI_2027/
+SpikeDet_AAAI27/
 ├── spikedet/
 │   ├── nn/
 │   │   ├── tmlif.py
@@ -39,7 +39,7 @@ Based on YOLOv12 and Ultralytics YOLO; see [LICENSE](LICENSE) and [NOTICE](NOTIC
 
 ## Environment
 
-Tested with Python 3.11, PyTorch 2.2.2, torchvision 0.17.2, and CUDA 12.1. Run commands from the `SpikeDet_AAAI_2027` directory.
+Tested with Python 3.11, PyTorch 2.2.2, torchvision 0.17.2, and CUDA 12.1. Run commands from the `SpikeDet_AAAI27` directory.
 
 ```bash
 conda create -n spikedet python=3.11 -y
@@ -51,10 +51,10 @@ pip install -r requirements.txt
 
 Download the pretrained weights from GitHub Releases and save them at these paths relative to the repository root:
 
-- [SpikeDet-S](https://github.com/JianScript/SpikeDet_AAAI_2027/releases/download/weights-v1/SpikeDet-S.pt): `weights/SpikeDet-S.pt`
-- [SpikeDet-M](https://github.com/JianScript/SpikeDet_AAAI_2027/releases/download/weights-v1/SpikeDet-M.pt): `weights/SpikeDet-M.pt`
-- [SpikeDet-L](https://github.com/JianScript/SpikeDet_AAAI_2027/releases/download/weights-v1/SpikeDet-L.pt) (T=4): `weights/SpikeDet-L.pt`
-- [SpikeDet-X](https://github.com/JianScript/SpikeDet_AAAI_2027/releases/download/weights-v1/SpikeDet-X.pt): `weights/SpikeDet-X.pt`
+- [SpikeDet-S](https://github.com/JianScript/SpikeDet_AAAI27/releases/download/weights-v1/SpikeDet-S.pt): `weights/SpikeDet-S.pt`
+- [SpikeDet-M](https://github.com/JianScript/SpikeDet_AAAI27/releases/download/weights-v1/SpikeDet-M.pt): `weights/SpikeDet-M.pt`
+- [SpikeDet-L](https://github.com/JianScript/SpikeDet_AAAI27/releases/download/weights-v1/SpikeDet-L.pt) (T=4): `weights/SpikeDet-L.pt`
+- [SpikeDet-X](https://github.com/JianScript/SpikeDet_AAAI27/releases/download/weights-v1/SpikeDet-X.pt): `weights/SpikeDet-X.pt`
 
 ```bash
 python predict.py --weights weights/SpikeDet-S.pt --source path/to/image.jpg --device cuda:0
