@@ -2,7 +2,9 @@
 
 [English](README.md) | [简体中文](README_zh-CN.md)
 
-Official implementation of **SpikeDet**, accepted at **AAAI 2027**. The paper link will be added after the arXiv upload.
+Official implementation of **SpikeDet**, accepted at **AAAI 2027**.
+
+[Paper (arXiv:2612.14713)](https://arxiv.org/abs/2612.14713)
 
 ## Abstract
 
@@ -90,4 +92,15 @@ Use `--scale s`, `m`, `l`, or `x`. `--batch` specifies the global batch size acr
 
 ## Reference
 
-Citation details will be added after the paper is available on arXiv.
+If you find this repo useful, please cite our paper:
+
+```bibtex
+@article{zhang2026unleashing,
+  title={Unleashing {SNNs} for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention},
+  author={Zhang, Jianshu and Ren, Yuji and Huang, Wei and Yuan, Xinzhe and Chen, Zhuo and Ye, Nanyang and Gu, Qinying},
+  journal={arXiv preprint arXiv:2612.14713},
+  year={2026},
+  doi={10.48550/arXiv.2612.14713},
+  url={https://arxiv.org/abs/2612.14713}
+}
+```

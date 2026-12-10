@@ -2,7 +2,9 @@
 
 [English](README.md) | [简体中文](README_zh-CN.md)
 
-**SpikeDet** 官方实现，论文已被 **AAAI 2027** 接收。论文上传 arXiv 后将补充链接。
+**SpikeDet** 官方实现，论文已被 **AAAI 2027** 接收。
+
+[论文（arXiv:2612.14713）](https://arxiv.org/abs/2612.14713)
 
 ## 摘要
 
@@ -90,4 +92,15 @@ torchrun --standalone --nproc_per_node=8 train.py --scale s --data configs/datas
 
 ## Reference
 
-论文上传 arXiv 后补充引用信息。
+如果你觉得本仓库有帮助，欢迎引用我们的论文：
+
+```bibtex
+@article{zhang2026unleashing,
+  title={Unleashing {SNNs} for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention},
+  author={Zhang, Jianshu and Ren, Yuji and Huang, Wei and Yuan, Xinzhe and Chen, Zhuo and Ye, Nanyang and Gu, Qinying},
+  journal={arXiv preprint arXiv:2612.14713},
+  year={2026},
+  doi={10.48550/arXiv.2612.14713},
+  url={https://arxiv.org/abs/2612.14713}
+}
+```
